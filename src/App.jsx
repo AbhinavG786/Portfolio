@@ -1,11 +1,13 @@
 import { useState } from 'react'
 import './App.css'
+import Navbar from './components/Navbar/Navbar.jsx'
 
 function App() {
 
   return (
     <>
-<h1>Test</h1>
+    <Navbar />
+{/* <h1>Test</h1> */}
     </>
   )
 }
