@@ -3,9 +3,10 @@ import darkmode from "../../assets/darkmode.svg"
 
 function Navbar() {
   return (
+
     <nav>
      <div className="inline-flex justify-start items-center gap-40">
-    <div className="justify-start text-black text-3xl font-normal font-['Oleo_Script']">Georgy</div>
+    <div className="justify-start text-black text-3xl font-normal font-['Oleo_Script']">Abhinav</div>
     <div className="flex justify-start items-start gap-12">
         <div className="justify-start text-sky-400 text-lg font-semibold font-['Montserrat']">Home</div>
         <div className="justify-start text-zinc-950 text-lg font-medium font-['Montserrat']">About</div>
