@@ -21,7 +21,7 @@ function Hero() {
         <span className="bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text text-transparent">Full Stack Developer</span> 
         <span>🧙‍♂️</span>
       </div>
-      <div className="w-[793px] relative h-24 text-center justify-start top-1/2 left-1/4 transform -translate-y-1/16 text-neutral-600 text-lg font-medium font-['Poppins'] leading-loose">
+      <div className="w-[793px] relative h-[90px] text-center justify-start top-1/2 left-1/4 transform -translate-y-1/16 text-neutral-600 text-lg font-medium font-['Poppins'] leading-loose">
         As a passionate full stack developer, with expertise in machine
         learning, AI, and data analytics, I thrive on the challenges of
         exploring complex data landscapes and uncovering meaningful patterns
@@ -29,7 +29,7 @@ function Hero() {
       </div>
       <div
         data-property-1="Default"
-        className="w-48 h-14 p-2.5 mt-1.5 relative top-1/2 left-1/7 rounded-[75px] outline-1 outline-offset-[-1px] outline-sky-400 inline-flex justify-center items-center gap-2.5"
+        className="w-48 h-14 p-2.5 mt-1.5 relative top-1/2 left-1/7 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 inline-flex justify-center items-center gap-2.5"
       >
         <div className="justify-start text-neutral-600 text-base font-medium font-['Montserrat']">
           Contact Me
