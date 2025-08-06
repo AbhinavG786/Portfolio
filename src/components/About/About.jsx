@@ -1,4 +1,5 @@
 import React from "react";
+import "@fontsource/inter/400.css"
 
 function About() {
   return (

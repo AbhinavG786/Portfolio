@@ -2,6 +2,7 @@ import React from "react";
 import whitecrisscross from "../../assets/whitecrisscross.svg";
 import blackcrisscross from "../../assets/blackcrisscross.svg";
 import profilePic from "../../assets/profilePic.png";
+import "@fontsource/poppins/500.css";
 
 function Hero() {
   return (
