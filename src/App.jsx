@@ -6,6 +6,7 @@ import About from './components/About/About.jsx'
 import Service from './components/Services/Services.jsx'
 import Projects from './components/Projects/Projects.jsx'
 import Contact from './components/Contact/Contact.jsx'
+import Footer from './components/Footer/Footer.jsx'
 
 function App() {
 
@@ -17,6 +18,7 @@ function App() {
     <Service />
     <Projects />
     <Contact />
+    <Footer />
     </>
   )
 }
