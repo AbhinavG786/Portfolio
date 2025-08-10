@@ -22,11 +22,8 @@ function Hero() {
         <span className="bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text text-transparent">Full Stack Developer</span> 
         <span>🧙‍♂️</span>
       </div>
-      <div className="w-[793px] mt-1 relative h-[90px] tracking-wider text-center justify-start top-1/2 left-1/4 transform -translate-y-1/16 text-neutral-600 text-lg font-medium font-['Poppins'] leading-loose">
-        As a passionate full stack developer, with expertise in machine
-        learning, AI, and data analytics, I thrive on the challenges of
-        exploring complex data landscapes and uncovering meaningful patterns
-        that drive innovation
+      <div className="w-210 mt-1 relative h-23 tracking-wider text-center justify-start top-1/2 left-1/4 transform -translate-y-1/16 text-neutral-600 text-lg font-medium font-['Poppins'] leading-loose">
+        As a passionate full stack developer, I love crafting seamless digital experiences — from intuitive, pixel-perfect frontends to robust scalable backends — turning ideas into impactful, user-friendly solutions.
       </div>
       <div
         data-property-1="Default"
