@@ -42,3 +42,14 @@
 .read-the-docs {
   color: #888;
 }
+
+.slick-slide > div {
+  display: flex;
+  justify-content: center;
+}
+
+.carousel-container {
+  min-height: 300px; /* adjust to your card height */
+}
+
+
