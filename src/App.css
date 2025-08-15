@@ -52,4 +52,23 @@
   min-height: 300px; /* adjust to your card height */
 }
 
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+html.dark, body.dark {
+  background-color: #000;
+}
+
+/* Remove container constraints on #root */
+#root {
+  margin: 0;
+  padding: 0;
+  max-width: none; /* removes that fixed width */
+}
+
+
+
 

@@ -1,6 +1,6 @@
 import React from "react";
 import { useState } from "react";
-import "@fontsource/inter/400.css";
+import "@fontsource/inter/700.css";
 import "@fontsource/raleway/400.css";
 import dropdownVector from "../../assets/dropdownVector.svg";
 
@@ -32,8 +32,8 @@ function Contact() {
         </label>
         <input
           type="text"
-          placeholder="    full name"
-          className="w-[696px] h-16 rounded-[10px] border border-neutral-600"
+          placeholder="full name"
+          className="w-174 h-16 px-3 rounded-[10px] border border-neutral-600"
         />
         <label
           htmlFor="Email"
@@ -43,8 +43,8 @@ function Contact() {
         </label>
         <input
           type="text"
-          placeholder="    example@gmail.com"
-          className="w-[696px] h-16 rounded-[10px] border border-neutral-600"
+          placeholder="example@gmail.com"
+          className="w-174 h-16 px-3 rounded-[10px] border border-neutral-600"
         />
         <label
           htmlFor="Service"
@@ -56,7 +56,7 @@ function Contact() {
           id="services"
           value={selectedService}
           onChange={(e) => setSelectedService(e.target.value)}
-          className="w-[696px] h-16 rounded-[10px] border border-neutral-600 px-4 py-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          className="w-174 h-16 rounded-[10px] border border-neutral-600 px-4 py-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
         >
           <option value="" disabled>
             Select a service
@@ -92,14 +92,14 @@ function Contact() {
         >
           Message
         </label>
-        <input
-          type="textarea"
-          className="w-[696px] h-56 rounded-[10px] border border-neutral-600"
-        />
-        <button className="w-[696px] h-16 relative bg-neutral-600 rounded-[10px] overflow-hidden  hover:bg-neutral-900 transition-colors duration-300">
+        <textarea
+          placeholder="Type your message..."
+          className="w-174 h-56 px-3 py-3 rounded-[10px] border border-neutral-600 resize-none"
+        ></textarea>
+        <button className="w-174 h-16 relative bg-neutral-600 rounded-[10px] overflow-hidden  hover:bg-neutral-900 transition-colors duration-300">
           <label
             htmlFor="submit"
-            className="left-[301px] top-[19px] absolute text-center justify-start text-white text-base font-bold font-['Raleway'] leading-normal"
+            className="left-75 top-5 absolute text-center justify-start text-white text-base font-bold font-['Raleway'] leading-normal"
           >
             Get in Touch
           </label>

@@ -11,28 +11,28 @@ import "slick-carousel/slick/slick-theme.css";
 
 const projects = [
   {
-    title: "Project One",
-    description: "This is my first project",
+    title: "Recruitment Platform",
+    description: "Node.js,Express,Prisma,PostgreSQL,AWS-S3,Cloudinary,Swagger-Docs",
     image: projectPic,
   },
   {
-    title: "Project Two",
-    description: "This is my second project",
+    title: "Horizon",
+    description: "Node.js,Mongoose,MongoDB,Socket-IO,Passport.js",
     image: projectPic,
   },
   {
-    title: "Project Three",
-    description: "This is my third project",
+    title: "Cartless",
+    description: "Node.js,Express,Mongoose,Prisma-ORM,PostgreSQL,Passport.js",
     image: projectPic,
   },
   {
-    title: "Project Four",
-    description: "This is my fourth project",
+    title: "Eventure",
+    description: "Node.js,TypeScript,TypeORM,PostgreSQL,Firebase,Redis,ImageKit",
     image: projectPic,
   },
   {
-    title: "Project Five",
-    description: "This is my fifth project",
+    title: "Portfolio",
+    description: "React,TailWindCSS,JavaScript,Framer-Motion,React-Slick",
     image: projectPic,
   },
 ];
@@ -63,6 +63,7 @@ const sliderRef = useRef(null);
   const slidesToShow = 3; // adjust
   const totalSlides = projects.length;
 
+  
 //   useEffect(() => {
 //     if (currentSlide >= totalSlides - slidesToShow) {
 //       // Reached last slide
@@ -76,6 +77,7 @@ const sliderRef = useRef(null);
 
  const settings = {
     infinite:false,
+    adaptiveHeight: false,
     speed: 600,
     slidesToShow: 3,
     slidesToScroll: 1,
@@ -154,7 +156,7 @@ beforeChange: (current, next) => {
                   <div className="w-72 justify-start text-left text-neutral-600 text-xl font-bold font-['Inter'] leading-loose">
                     {p.title}
                   </div>
-                  <div className="w-60 justify-start text-left text-neutral-600 text-sm font-medium font-['Inter'] leading-tight">
+                  <div className="w-78 justify-start text-left tracking-wider text-neutral-600 text-sm font-medium font-['Inter'] leading-tight break-words">
                     {p.description}
                   </div>
                 </div>
@@ -163,6 +165,23 @@ beforeChange: (current, next) => {
                 </div>
               </div>
               </div>
+             {/* <div className="w-96 flex flex-col gap-8 h-full">
+  <img className="self-stretch h-48 " src={p.image} alt="project" />
+  <div className="flex-1 flex justify-between items-end">
+    <div className="flex flex-col justify-center items-start gap-4">
+      <div className="w-72 text-left text-neutral-600 text-xl font-bold font-['Inter'] leading-loose">
+        {p.title}
+      </div>
+      <div className="w-78 text-left tracking-wider text-neutral-600 text-sm font-medium font-['Inter'] leading-tight break-words">
+        {p.description}
+      </div>
+    </div>
+    <div className="p-2 bg-sky-400 rounded-[64.97px] flex justify-center items-center gap-2.5">
+      <img src={projectSend} alt="send" />
+    </div>
+  </div>
+</div> */}
+
             </motion.div>
             {/* </AnimatePresence> */}
           </div>

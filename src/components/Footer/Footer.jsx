@@ -30,7 +30,7 @@ function Footer() {
       </div>
       <div className="-mx-[calc((100vw-1280px)/2)] w-screen  mt-10 mb-9 h-0 justify-start items-start outline-1 outline-offset-[-0.50px] outline-neutral-600" />
     <div className="inline-flex gap-160 h-8">
-        <div className="w-72 h-8 mr-10 text-left text-gray-800 text-base font-normal font-['Inter'] lowercase leading-normal tracking-tight">© 2023 All rights reserved.<br/></div>
+        <div className="w-72 h-8 mr-10 text-left text-gray-800 text-base font-normal font-['Inter'] lowercase leading-normal tracking-tight">© 2025 All rights reserved.<br/></div>
        <div className="inline-flex items-center ">
          {/* <img src={linkedinlight} alt="links" className=" w-17 h-17" /> */}
          <img src={linkedinlight} alt="links" className=" w-8 h-8 m-3" />
