@@ -9,25 +9,25 @@ function Navbar({ toggleDark, dark }) {
   return (
     <nav className="pt-10">
       <div className="inline-flex justify-start items-center gap-40">
-        <div className="justify-start text-black text-3xl font-normal font-['Oleo_Script'] dark:text-white">
+        <span className=" text-black text-3xl font-normal font-['Oleo_Script'] dark:text-white">
           Abhinav
-        </div>
+        </span>
         <div className="flex justify-start items-start gap-12">
-          <div className="justify-start text-sky-400 text-lg font-semibold font-['Montserrat']">
+          <button className=" text-sky-400 text-lg font-semibold font-['Montserrat'] hover:text-blue-400">
             Home
-          </div>
-          <div className="justify-start text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200">
+          </button>
+          <button className=" text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200 hover:text-blue-400">
             About
-          </div>
-          <div className="justify-start text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200">
+          </button>
+          <button className=" text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200 hover:text-blue-400">
             Projects
-          </div>
-          <div className="justify-start text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200">
+          </button>
+          <button className=" text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200 hover:text-blue-400">
             Services
-          </div>
-          <div className="justify-start text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200">
+          </button>
+          <button className=" text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200 hover:text-blue-400">
             Resume
-          </div>
+          </button>
         </div>
         <button className="w-32 h-11 p-2.5 rounded-lg outline-2 outline-offset-[-2px] outline-neutral-600 flex justify-center items-center hover:bg-gray-300 dark:text-gray-200 dark:outline-sky-400 dark:hover:bg-sky-400">
           <label className="justify-start text-neutral-600 text-lg font-medium font-['Montserrat'] dark:text-gray-200">

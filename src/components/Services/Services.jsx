@@ -5,7 +5,7 @@ import "@fontsource/inter/600.css";
 
 function Service() {
   return (
-    <div className="justify-start mt-[220px] text-neutral-600 text-5xl font-extrabold font-['Inter']">
+    <div className="justify-start mt-[220px] text-neutral-600 text-5xl font-extrabold font-['Inter'] dark:text-white">
       What I do
       <div className="justify-start mb-[80px] text-sky-400 text-sm font-semibold font-['Inter']">
         <span className="bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text text-transparent">
@@ -13,19 +13,19 @@ function Service() {
         </span>
       </div>
       <div className="inline-flex">
-        <div className="w-72 h-72  rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA]">
-          <div className=" mt-[30px] ml-[26px] bg-sky-200 rounded-lg inline-flex justify-start items-start transform -translate-x-28 gap-2.5 overflow-hidden">
+        <div className="w-72 h-72 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505] ">
+          <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg  overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
-              <div className="w-6 h-5 left-[8px] top-[8px] absolute">
+              <div className="w-6 h-5 left-2 top-2 absolute">
                 <img src={cardPic} alt="Card" className="" />
               </div>
             </div>
           </div>
-          <div className="w-64 inline-flex flex-col justify-start items-start transform -translate-y-3 gap-5">
-            <div className="w-60 text-left px-2 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight">
+          <div className="w-64 mt-24 inline-flex flex-col gap-5">
+            <div className="w-60 text-left px-2 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Engaging UI/UX Design
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight">
+            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               From concept to interface, I craft responsive, visually engaging,
               and intuitive web apps. Using frameworks like React & Tailwind
               CSS, I ensure your site delivers seamless experiences across
@@ -34,19 +34,19 @@ function Service() {
             </div>
           </div>
         </div>
-        <div className="w-72 h-72 ml-[28px] rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA]">
-          <div className=" mt-[30px] ml-[26px] bg-sky-200 rounded-lg inline-flex justify-start items-start transform -translate-x-28 gap-2.5 overflow-hidden">
+        <div className="w-72 h-72 ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+          <div className=" absolute mt-8 ml-6 bg-sky-200 rounded-lg  overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
-              <div className="w-6 h-5 left-[8px] top-[8px] absolute">
+              <div className="w-6 h-5 left-2 top-2 absolute">
                 <img src={cardPic} alt="Card" />
               </div>
             </div>
           </div>
-          <div className="w-64 inline-flex flex-col justify-start items-start transform -translate-y-3 gap-5">
-            <div className="w-60 px-2 text-left text-neutral-600 text-base font-semibold font-['Inter'] leading-tight">
+          <div className="w-64 mt-24 inline-flex flex-col gap-5">
+            <div className="w-60 px-2 text-left text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Robust Backend Systems
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight">
+            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I build robust, secure, and scalable backend systems using
               Node.js, Express, and databases like MongoDB and PostgreSQL ,
               ensuring smooth performance, reliable APIs, and efficient data
@@ -55,19 +55,19 @@ function Service() {
             </div>
           </div>
         </div>
-        <div className="w-72 h-72 ml-[28px] rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA]">
-          <div className=" mt-[30px] ml-[26px] bg-sky-200 rounded-lg inline-flex justify-start items-start transform -translate-x-28 gap-2.5 overflow-hidden">
+        <div className="w-72 h-72 ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+          <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
-              <div className="w-6 h-5 left-[8px] top-[8px] absolute">
+              <div className="w-6 h-5 left-2 top-2 absolute">
                 <img src={cardPic} alt="Card" className="" />
               </div>
             </div>
           </div>
-          <div className="w-64 inline-flex flex-col justify-start items-start transform -translate-y-3 gap-5">
-            <div className="w-60 px-2 text-left justify-start text-neutral-600 text-base font-semibold font-['Inter'] leading-tight">
+          <div className="w-64 mt-24 inline-flex flex-col gap-5">
+            <div className="w-60 px-2 text-left  text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Efficient Data Management
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight">
+            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I architect, optimize, and secure relational and NoSQL databases,
               ensuring fast queries, scalable structures, and dependable
               performance to keep data accessible, reliable, and well-organized
@@ -78,19 +78,19 @@ function Service() {
         </div>
       </div>
       <div className="inline-flex mt-7">
-        <div className="w-152 h-72  rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA]">
-          <div className=" mt-[30px] bg-sky-200 rounded-lg inline-flex  transform -translate-x-33 gap-2.5 overflow-hidden">
+        <div className="w-152 h-72 flex flex-wrap relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+          <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
-              <div className="w-6 h-5 left-[8px] top-[8px] absolute">
+              <div className="w-6 h-5 left-2 top-2 absolute">
                 <img src={cardPic} alt="Card" />
               </div>
             </div>
           </div>
-          <div className="w-64 inline-flex flex-col transform -translate-x-43 translate-y-10 gap-5">
-            <div className="w-60 text-left  text-neutral-600 text-base font-semibold font-['Inter'] leading-tight">
+          <div className="w-72 mt-24 ml-6 flex flex-col gap-5">
+            <div className="w-60 text-left  text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Cloud & DevOps Excellence
             </div>
-            <div className="w-75 h-32 transform -translate-x-0 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight">
+            <div className="w-75 h-32 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I streamline deployment with Docker and Kubernetes, leveraging AWS
               for scalable, secure, and high-performance environments—ensuring
               smooth CI/CD workflows, reliable application delivery, and
@@ -98,24 +98,26 @@ function Service() {
               <br />
             </div>
           </div>
+          <div className="mt-8 ml-6">
           <img
-            className="w-60 h-56 rounded-[10px] transform translate-x-85 -translate-y-48"
+            className="w-60 h-56 rounded-[10px] "
             src={cardPhoto}
           />
+          </div>
         </div>
-        <div className="w-72 h-72 ml-[28px] rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA]">
-          <div className=" mt-[30px] ml-[26px] bg-sky-200 rounded-lg inline-flex justify-start items-start transform -translate-x-28 gap-2.5 overflow-hidden">
+        <div className="w-72 h-72 ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+          <div className=" mt-8 ml-6 absolute bg-sky-200 rounded-lg overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
-              <div className="w-6 h-5 left-[8px] top-[8px] absolute">
+              <div className="w-6 h-5 left-2 top-2 absolute">
                 <img src={cardPic} alt="Card" />
               </div>
             </div>
           </div>
-          <div className="w-64 inline-flex flex-col justify-start items-start transform -translate-y-3 gap-5">
-            <div className="w-60 text-left px-2 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight">
+          <div className="w-64 mt-24 inline-flex flex-col gap-5">
+            <div className="w-60 text-left px-2 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Performance & Security
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight">
+            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I fine-tune applications for speed, efficiency, and stability
               while implementing strong security measures, protecting user data,
               and ensuring a reliable, safe digital experience for all users.
