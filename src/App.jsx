@@ -26,7 +26,7 @@ function App() {
   return (
     <>
       {/* <div className={dark ? "dark" : ""  }> */}
-        <div className={`${dark ? "dark" : ""} min-h-screen bg-slate-200 dark:bg-zinc-900 transition-colors duration-300`}>
+        <div className={`${dark ? "dark" : ""} min-h-screen overflow-x-hidden bg-slate-200 dark:bg-zinc-900 transition-colors duration-300`}>
         <Navbar toggleDark={() => setDark((prev) => !prev)} dark={dark} />
         <Hero dark={dark}/>
         <About />

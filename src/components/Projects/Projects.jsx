@@ -117,13 +117,15 @@ beforeChange: (current, next) => {
     }, 800);
   };
   return (
-    <div className="mt-[220px]">
-      <div className="justify-start text-neutral-600 text-5xl font-extrabold font-['Inter']">
+    <div className="mt-56 ml-22">
+      <div className="ml-144">
+      <div className="justify-start text-neutral-600 text-5xl font-extrabold font-['Inter'] dark:text-white">
         Projects
       </div>
-      <span className="bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text justify-start text-sm font-semibold font-['Inter'] text-transparent">
+      <span className="ml-8 bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text justify-start text-sm font-semibold font-['Inter'] text-transparent">
         Some of my Work
       </span>
+      </div>
       <div className="mt-20 mb-20">
       <Slider {...settings} ref={sliderRef}>
         {projects.map((p, index) => (
@@ -153,16 +155,16 @@ beforeChange: (current, next) => {
               <img className="self-stretch h-48" src={p.image} alt="nothing" />
               <div className="self-stretch inline-flex justify-between items-end">
                 <div className="inline-flex flex-col justify-center items-start gap-4">
-                  <div className="w-72 justify-start text-left text-neutral-600 text-xl font-bold font-['Inter'] leading-loose">
+                  <div className="w-72 justify-start text-left text-neutral-600 text-xl font-bold font-['Inter'] leading-loose dark:text-[#C1C1C1]">
                     {p.title}
                   </div>
-                  <div className="w-78 justify-start text-left tracking-wider text-neutral-600 text-sm font-medium font-['Inter'] leading-tight break-words">
+                  <div className="w-78 justify-start text-left tracking-wider text-neutral-600 text-sm font-medium font-['Inter'] leading-tight break-words dark:text-[#A9A9A9] ">
                     {p.description}
                   </div>
                 </div>
-                <div className="p-2 bg-sky-400 rounded-[64.97px] flex justify-center items-center gap-2.5">
+                <button className="p-2 bg-sky-400 rounded-[64.97px] flex justify-center items-center gap-2.5 ">
                   <img src={projectSend} alt="send" />
-                </div>
+                </button>
               </div>
               </div>
              {/* <div className="w-96 flex flex-col gap-8 h-full">
@@ -188,11 +190,11 @@ beforeChange: (current, next) => {
         ))}
       </Slider>
       </div>
-      <div className="w-53 h-14 p-2.5 rounded-[50px] outline-1 outline-offset-[-1px] outline-neutral-600 inline-flex justify-center items-center gap-2.5">
-        <div className="justify-start text-neutral-600 text-xl font-normal font-['Inter'] leading-loose">
+      <button className="w-52 h-14 p-2.5 ml-146 rounded-[50px] outline-1 outline-offset-[-1px] outline-neutral-600 inline-flex justify-center items-center gap-2.5 dark:outline-sky-400  dark:hover:bg-sky-400">
+        <label className="justify-start text-neutral-600 text-xl font-normal font-['Inter'] leading-loose dark:text-white">
           View all
-        </div>
-      </div>
+        </label>
+      </button>
     </div>
   );
 }

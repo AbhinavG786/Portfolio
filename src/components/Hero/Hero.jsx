@@ -7,9 +7,9 @@ import "@fontsource/poppins/500.css";
 function Hero({dark}) {
   return (
     // <div className="w-[1025px] h-[764px] bg-gradient-to-l from-zinc-900 to-zinc-900/60 rounded-[500px]" >
-    <div className="w-256 h-190 mt-9 mx-60 ">
+    <section className="relative w-full overflow-x-hidden h-190 mt-9 mx-60 ">
        {dark ? (
-                    <img src={blackcrisscross} alt="criss-cross" className="absolute" />
+                    <img src={blackcrisscross} alt="criss-cross" className="absolute"  />
                 ) : (
                   <img src={whitecrisscross} alt="criss-cross" className="absolute " />
                 )}
@@ -31,13 +31,13 @@ function Hero({dark}) {
       </div>
       <button
         data-property-1="Default"
-        className="relative w-48 h-14 mt-158 ml-3 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 dark:outline-sky-400 "
+        className="relative w-48 h-14 mt-158 ml-106 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 dark:outline-sky-400 dark:hover:bg-sky-500 "
       >
         <label className="justify-start text-neutral-600 dark:text-white text-base font-medium font-['Montserrat']">
           Contact Me
         </label>
       </button>
-    </div>
+    </section>
   );
 }
 

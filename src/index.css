@@ -1,3 +1,7 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* index.css or globals */
+html, body {
+  @apply bg-white dark:bg-black min-h-screen;
+}

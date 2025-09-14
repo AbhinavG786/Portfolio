@@ -7,7 +7,7 @@ import { img } from "framer-motion/client";
 
 function Navbar({ toggleDark, dark }) {
   return (
-    <nav className="pt-10">
+    <nav className="pt-10  ml-34">
       <div className="inline-flex justify-start items-center gap-40">
         <span className=" text-black text-3xl font-normal font-['Oleo_Script'] dark:text-white">
           Abhinav
