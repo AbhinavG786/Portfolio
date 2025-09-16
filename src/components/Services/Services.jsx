@@ -25,10 +25,10 @@ function Service() {
             </div>
           </div>
           <div className="w-64 mt-24 inline-flex flex-col gap-5">
-            <div className="w-60 text-left px-2 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
+            <div className="w-60 text-left px-2 ml-4 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Engaging UI/UX Design
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
+            <div className="w-60 h-32 px-2 ml-4 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               From concept to interface, I craft responsive, visually engaging,
               and intuitive web apps. Using frameworks like React & Tailwind
               CSS, I ensure your site delivers seamless experiences across
@@ -46,10 +46,10 @@ function Service() {
             </div>
           </div>
           <div className="w-64 mt-24 inline-flex flex-col gap-5">
-            <div className="w-60 px-2 text-left text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
+            <div className="w-60 px-2 ml-4 text-left text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Robust Backend Systems
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
+            <div className="w-60 h-32 px-2 ml-4 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I build robust, secure, and scalable backend systems using
               Node.js, Express, and databases like MongoDB and PostgreSQL ,
               ensuring smooth performance, reliable APIs, and efficient data
@@ -67,10 +67,10 @@ function Service() {
             </div>
           </div>
           <div className="w-64 mt-24 inline-flex flex-col gap-5">
-            <div className="w-60 px-2 text-left  text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
+            <div className="w-60 px-2 ml-4 text-left  text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Efficient Data Management
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
+            <div className="w-60 h-32 px-2 ml-4 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I architect, optimize, and secure relational and NoSQL databases,
               ensuring fast queries, scalable structures, and dependable
               performance to keep data accessible, reliable, and well-organized
@@ -117,10 +117,10 @@ function Service() {
             </div>
           </div>
           <div className="w-64 mt-24 inline-flex flex-col gap-5">
-            <div className="w-60 text-left px-2 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
+            <div className="w-60 text-left px-2 ml-4 text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Performance & Security
             </div>
-            <div className="w-60 h-32 px-2 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
+            <div className="w-60 h-32 px-2 ml-4 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I fine-tune applications for speed, efficiency, and stability
               while implementing strong security measures, protecting user data,
               and ensuring a reliable, safe digital experience for all users.
