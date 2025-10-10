@@ -117,8 +117,8 @@ beforeChange: (current, next) => {
     }, 800);
   };
   return (
-    <div className="mt-56 ml-22">
-      <div className="ml-144">
+    <div className="sm:mt-56 sm:ml-22 mt-30 ml-10">
+      <div className="sm:ml-144 ml-22">
       <div className="justify-start text-neutral-600 text-5xl font-extrabold font-['Inter'] dark:text-white">
         Projects
       </div>
