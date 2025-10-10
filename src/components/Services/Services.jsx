@@ -6,8 +6,8 @@ import { div } from "framer-motion/client";
 
 function Service() {
   return (
-    <div className=" mt-55 ml-80">
-    <div className="justify-start ml-86 text-neutral-600 text-5xl font-extrabold font-['Inter'] dark:text-white">
+    <div className=" mt-55 sm:ml-80 ml-10">
+    <div className="justify-start sm:ml-86 ml-0 text-neutral-600 sm:text-5xl text-2xl font-extrabold font-['Inter'] dark:text-white">
       What I do
       <div className="justify-start mb-[80px] text-sky-400 text-sm font-semibold font-['Inter']">
         <span className="ml-18 bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text text-transparent">
@@ -15,7 +15,7 @@ function Service() {
         </span>
       </div>
       </div>
-      <div className="inline-flex">
+      <div className="sm:inline-flex flex flex-col">
         <div className="w-72 h-72 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505] ">
           <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg  overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
@@ -80,7 +80,7 @@ function Service() {
           </div>
         </div>
       </div>
-      <div className="inline-flex mt-7">
+      <div className="sm:inline-flex flex flex-col mt-7">
         <div className="w-152 h-72 flex flex-wrap relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
           <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
