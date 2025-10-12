@@ -117,8 +117,9 @@ beforeChange: (current, next) => {
     }, 800);
   };
   return (
-    <div className="sm:mt-56 sm:ml-22 mt-30 ml-10">
-      <div className="sm:ml-144 ml-22">
+    <section id="Projects">
+    <div className="sm:mt-56 sm:ml-22 mt-30 ml-6">
+      <div className="sm:ml-144 ml-24">
       <div className="justify-start text-neutral-600 text-5xl font-extrabold font-['Inter'] dark:text-white">
         Projects
       </div>
@@ -196,6 +197,7 @@ beforeChange: (current, next) => {
         </label>
       </button>
     </div>
+    </section>
   );
 }
 

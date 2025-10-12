@@ -2,11 +2,12 @@ import React from "react";
 import cardPic from "../../assets/CardPic.svg";
 import cardPhoto from "../../assets/CardPhoto.svg";
 import "@fontsource/inter/600.css";
-import { div } from "framer-motion/client";
+import { div, section } from "framer-motion/client";
 
 function Service() {
   return (
-    <div className=" mt-55 sm:ml-72 ml-10">
+    <section id="Services">
+    <div className=" sm:mt-55 mt-30 sm:ml-72 ml-10">
     <div className="justify-start sm:ml-92 ml-30 text-neutral-600 sm:text-5xl text-2xl font-extrabold font-['Inter'] dark:text-white">
       What I do
       <div className="justify-start mb-20 text-sky-400 text-sm font-semibold font-['Inter']">
@@ -132,6 +133,7 @@ function Service() {
       </div>
       </div>
     </div>
+    </section>
   );
 }
 

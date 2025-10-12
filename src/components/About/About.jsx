@@ -1,8 +1,10 @@
 import React from "react";
 import "@fontsource/inter/400.css"
+import { section } from "framer-motion/client";
 
 function About() {
   return (
+    <section id="About">
     <div className="sm:mt-44 mt-16 sm:ml-82 ml-14">
       <div className="justify-start sm:ml-82 ml-26 text-zinc-800 sm:text-5xl text-2xl font-extrabold font-['Inter'] dark:text-white">
         About Me
@@ -19,6 +21,7 @@ function About() {
     <label className="justify-start text-blue-950 text-base font-medium font-['Montserrat'] dark:text-white">Download Resume</label>
 </button>
     </div>
+    </section>
   );
 }
 

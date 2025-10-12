@@ -12,14 +12,14 @@ import discordlight from "../../assets/discordlight.svg";
 function Footer() {
   const [isMobileView,setIsMobileView]=React.useState(false);
   return (
-    <div className="inline-flex flex-col mt-55 ">
+    <div className="inline-flex flex-col sm:mt-55 mt-24 ">
       <div className="inline-flex  sm:gap-64 gap-10 sm:ml-28 ml-12">
         <div className="sm:w-174 w-40 text-left justify-start text-gray-800  sm:text-6xl text-lg font-medium font-['Inter'] capitalize sm:leading-[66.78px] sm:tracking-[4.41px] leading-tight tracking-wider dark:text-[#DEDEDE]">
           <span> Let’s</span>
           <br />
           <span>Work Together -</span>
         </div>
-        <div className="sm:w-80 sm:h-20 w-36 h-8 bg-zinc-300/0 rounded-2xl border-[2.00px] border-neutral-800 dark:border-[#484E53]">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bengupta786@gmail.com" target="_blank" className="sm:w-80 sm:h-20 w-36 h-8 bg-zinc-300/0 rounded-2xl border-[2.00px] border-neutral-800 dark:border-[#484E53]">
           <div className="inline-flex sm:gap-5 gap-1">
             <div className="sm:mt-6.5 sm:ml-4 mt-1.25 ml-2">
               <img src={gmail} alt="gmail" className="sm:w-6 sm:h-6 w-4 h-4 " />
@@ -28,7 +28,7 @@ function Footer() {
               bengupta786@gmail.com
             </div>
           </div>
-        </div>
+        </a>
       </div>
       {/* <div className="-mx-[calc((100vw-1280px)/2)] w-screen  mt-10 mb-9 h-0 justify-start items-start outline-1 outline-offset-[-0.50px] outline-neutral-600" /> */}
       <div className=" min-w-screen  mt-10 mb-9 h-0 outline-1 outline-offset-[-0.50px] outline-neutral-600" />

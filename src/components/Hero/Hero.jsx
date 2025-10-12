@@ -8,7 +8,7 @@ import "@fontsource/poppins/500.css";
 function Hero({ dark }) {
   return (
     // <div className="w-[1025px] h-[764px] bg-gradient-to-l from-zinc-900 to-zinc-900/60 rounded-[500px]" >
-    <section className="relative w-full overflow-x-hidden h-190 mt-9 sm:mx-60 mx-14">
+    <section id="Home" className="relative w-full overflow-x-hidden h-190 mt-9 sm:mx-60 mx-14">
       {/* {dark ? (
                     <img src={blackcrisscross} alt="criss-cross" className="absolute sm:w-256 sm:h-190 w-84 h-140"  />
 //                     <svg width="1025" height="764" viewBox="0 0 1025 764" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" className="absolute">

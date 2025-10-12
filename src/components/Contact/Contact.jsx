@@ -3,6 +3,7 @@ import { useState } from "react";
 import "@fontsource/inter/700.css";
 import "@fontsource/raleway/400.css";
 import dropdownVector from "../../assets/dropdownVector.svg";
+import { section } from "framer-motion/client";
 
 function Contact() {
   const [selectedService, setSelectedService] = useState("");
@@ -16,8 +17,9 @@ function Contact() {
   ];
 
   return (
-    <div className="inline-flex mt-54 sm:ml-100
-      ml-8 flex-col justify-start items-center">
+    <section id="Contact">
+    <div className="inline-flex sm:mt-54 sm:ml-100
+      ml-8 mt-16 flex-col justify-start items-center">
       <div className="justify-start text-gray-800 sm:text-5xl text-2xl font-extrabold font-['Inter'] dark:text-white">
         Get In Touch
       </div>
@@ -107,6 +109,7 @@ function Contact() {
         </button>
       </div>
     </div>
+    </section>
   );
 }
 
