@@ -3,9 +3,18 @@ import whitecrisscross from "../../assets/whitecrisscross.svg";
 import blackcrisscross from "../../assets/blackcrisscross.svg";
 import crisscrossinverted from "../../assets/crisscrossinverted.svg";
 import profilePic from "../../assets/profilePic.png";
+import realProfilePic from "../../assets/realProfilePic.jpg";
 import "@fontsource/poppins/500.css";
 
 function Hero({ dark }) {
+   const handleScroll = (sectionId) => {
+  const section = document.querySelector(sectionId);
+  if (section) {
+    const yOffset = -80; // navbar height or any adjustment
+    const y = section.getBoundingClientRect().top + window.pageYOffset + yOffset;
+    window.scrollTo({ top: y, behavior: "smooth" });
+  }
+};
   return (
     // <div className="w-[1025px] h-[764px] bg-gradient-to-l from-zinc-900 to-zinc-900/60 rounded-[500px]" >
     <section id="Home" className="relative w-full overflow-x-hidden h-190 mt-9 sm:mx-60 mx-14">
@@ -122,7 +131,7 @@ function Hero({ dark }) {
 
       {/* <div className="] bg-gradient-to-l from-zinc-900 to-zinc-900/60 rounded-[500px]" /> */}
       <img
-        src={profilePic}
+        src={realProfilePic}
         alt="nothing"
         className="absolute w-52 h-48 rounded-full sm:mt-35 sm:ml-102 mt-16 ml-16"
       />
@@ -141,6 +150,7 @@ function Hero({ dark }) {
         backends — turning ideas into impactful, user-friendly solutions.
       </div>
       <button
+        onClick={() => handleScroll("#Contact")}
         data-property-1="Default"
         className="relative sm:w-48 sm:h-14 w-40 h-10 sm:mt-158 mt-150 sm:ml-106 ml-22 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 dark:outline-sky-400 dark:hover:bg-sky-500 "
       >
