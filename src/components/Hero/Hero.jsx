@@ -17,7 +17,7 @@ function Hero({ dark }) {
 };
   return (
     // <div className="w-[1025px] h-[764px] bg-gradient-to-l from-zinc-900 to-zinc-900/60 rounded-[500px]" >
-    <section id="Home" className="relative w-full overflow-x-hidden h-190 mt-9 sm:mx-60 mx-14">
+    <section id="Home" className="relative w-full overflow-x-hidden h-190 mt-9 mx-auto flex justify-center items-center">
       {/* {dark ? (
                     <img src={blackcrisscross} alt="criss-cross" className="absolute sm:w-256 sm:h-190 w-84 h-140"  />
 //                     <svg width="1025" height="764" viewBox="0 0 1025 764" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" className="absolute">
@@ -59,13 +59,13 @@ function Hero({ dark }) {
           <img
             src={blackcrisscross}
             alt="criss-cross"
-            className="absolute sm:block hidden w-256 h-190"
+            className="absolute md:block hidden w-256 h-190"
           />
           {/* Mobile dark mode */}
           <img
             src={crisscrossinverted}
             alt="criss-cross-inverted"
-            className="absolute sm:hidden w-84 h-140"
+            className="absolute md:hidden w-84 h-140"
           />
         </>
       ) : (
@@ -74,7 +74,7 @@ function Hero({ dark }) {
           <img
             src={whitecrisscross}
             alt="criss-cross"
-            className="absolute sm:block hidden w-256 h-190"
+            className="absolute md:block hidden w-256 h-190"
           />
           {/* Mobile light mode — make inverted white */}
           {/* <img
@@ -88,7 +88,7 @@ function Hero({ dark }) {
             viewBox="0 0 339 564"
             xmlns="http://www.w3.org/2000/svg"
             xmlns:xlink="http://www.w3.org/1999/xlink"
-            className="absolute sm:hidden w-84 h-140 text-slate-200"
+            className="absolute md:hidden w-84 h-140 text-slate-200"
           >
             <defs>
               <pattern
@@ -133,18 +133,18 @@ function Hero({ dark }) {
       <img
         src={realProfilePic}
         alt="nothing"
-        className="absolute w-52 h-48 rounded-full sm:mt-35 sm:ml-102 mt-16 ml-16"
+        className="absolute w-52 h-48 rounded-full md:top-32 top-42"
       />
-      <div className="absolute sm:mt-90 sm:ml-70 mt-74 ml-8 text-neutral-600 sm:text-6xl text-4xl font-bold font-['Poppins'] dark:text-white">
+      <div className="absolute mt-16 md:mt-0 text-neutral-600 md:text-6xl text-4xl font-bold font-['Poppins'] dark:text-white">
         Abhinav Gupta
       </div>
-      <div className="absolute sm:mt-109 sm:ml-96 mt-86 ml-18 text-sky-400 sm:text-2xl text-lg font-semibold font-['Poppins']  ">
+      <div className="absolute md:mt-32 mt-36 ml-5 text-sky-400 md:text-2xl text-lg font-semibold font-['Poppins']  ">
         <span className="bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text text-transparent ">
           Full Stack Developer
         </span>
         <span>🧙‍♂️</span>
       </div>
-      <div className="absolute sm:w-210  sm:h-24 w-80 h-40 sm:mt-120 sm:ml-25 mt-100 ml-2 tracking-wider text-center text-neutral-600 sm:text-lg text-sm font-medium font-['Poppins'] leading-loose dark:text-gray-300">
+      <div className="absolute md:w-210  md:h-24 w-80 h-40 md:mt-72 mt-96 tracking-wider text-center text-neutral-600 md:text-lg text-sm font-medium font-['Poppins'] leading-loose dark:text-gray-300">
         As a passionate full stack developer, I love crafting seamless digital
         experiences — from intuitive, pixel-perfect frontends to robust scalable
         backends — turning ideas into impactful, user-friendly solutions.
@@ -152,7 +152,7 @@ function Hero({ dark }) {
       <button
         onClick={() => handleScroll("#Contact")}
         data-property-1="Default"
-        className="relative sm:w-48 sm:h-14 w-40 h-10 sm:mt-158 mt-150 sm:ml-106 ml-22 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 dark:outline-sky-400 dark:hover:bg-sky-500 "
+        className="relative md:w-48 md:h-14 w-40 h-10 md:mt-140 md:ml-4 mt-170 ml-6 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 dark:outline-sky-400 dark:hover:bg-sky-500 "
       >
         <label className="justify-start text-neutral-600 dark:text-white text-base font-medium font-['Montserrat']">
           Contact Me

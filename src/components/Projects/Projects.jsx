@@ -1,5 +1,7 @@
 import React from "react";
 import projectPic from "../../assets/projectPic.jpg";
+import recruitmentPlatform from "../../assets/recruitmentPlatform.png";
+import portfolio from "../../assets/portfolio.png";
 import projectSend from "../../assets/projectSend.svg";
 import "@fontsource/inter/400.css";
 
@@ -13,7 +15,7 @@ const projects = [
   {
     title: "Recruitment Platform",
     description: "Node.js,Express,Prisma,PostgreSQL,AWS-S3,Cloudinary,Swagger-Docs",
-    image: projectPic,
+    image: recruitmentPlatform,
   },
   {
     title: "Horizon",
@@ -33,7 +35,7 @@ const projects = [
   {
     title: "Portfolio",
     description: "React,TailWindCSS,JavaScript,Framer-Motion,React-Slick",
-    image: projectPic,
+    image: portfolio,
   },
 ];
 

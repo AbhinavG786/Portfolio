@@ -5,3 +5,7 @@
 html, body {
   @apply bg-white dark:bg-black min-h-screen;
 }
+
+@theme {
+  --breakpoint-2xl: 100rem;
+}
