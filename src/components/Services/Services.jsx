@@ -6,22 +6,21 @@ import { div, section } from "framer-motion/client";
 
 function Service() {
   return (
-    <section id="Services">
-    <div className=" sm:mt-55 mt-30 sm:ml-72 ml-10">
-    <div className="justify-start sm:ml-92 ml-30 text-neutral-600 sm:text-5xl text-2xl font-extrabold font-['Inter'] dark:text-white">
+    <section id="Services" className="lg:mt-55 mt-30 flex flex-col justify-center items-center">
+    <div className="justify-start  text-neutral-600 lg:text-5xl text-2xl font-extrabold font-['Inter'] dark:text-white">
       What I do
       <div className="justify-start mb-20 text-sky-400 text-sm font-semibold font-['Inter']">
-        <span className="sm:ml-18 ml-4 bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text text-transparent">
+        <span className="lg:ml-18 ml-4 bg-gradient-to-r  from-[#4FC3F7] to-[#484E53] bg-clip-text text-transparent">
           My Services
         </span>
       </div>
       </div>
-      <div className="">
-      <div className="sm:inline-flex inline-grid sm:ml-0 ml-9 gap-5">
+      <div className="flex flex-col justify-center">
+      <div className="lg:inline-flex inline-grid lg:ml-0 ml-2 gap-5">
         <div className="w-72 h-72 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505] ">
           <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg  overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
-              <div className="w-6 h-5 left-2 top-2 absolute">
+              <div className="w-6 h-5 left-2 top-2 absolute"> 
                 <img src={cardPic} alt="Card" className="" />
               </div>
             </div>
@@ -39,7 +38,7 @@ function Service() {
             </div>
           </div>
         </div>
-        <div className="w-72 h-72 sm:ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+        <div className="w-72 h-72 lg:ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
           <div className=" absolute mt-8 ml-6 bg-sky-200 rounded-lg  overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
               <div className="w-6 h-5 left-2 top-2 absolute">
@@ -60,7 +59,7 @@ function Service() {
             </div>
           </div>
         </div>
-        <div className="w-72 h-72 sm:ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+        <div className="w-72 h-72 lg:ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
           <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
               <div className="w-6 h-5 left-2 top-2 absolute">
@@ -82,8 +81,8 @@ function Service() {
           </div>
         </div>
       </div>
-      <div className="sm:inline-flex inline-grid sm:mt-7 mt-5 sm:ml-0 ml-9 gap-5 ">
-        <div className="sm:w-156 sm:h-72 w-72 h-136 sm:flex flex-wrap flex flex-col relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+      <div className="lg:inline-flex inline-grid lg:mt-7 mt-5 lg:ml-0 ml-2 gap-5 ">
+        <div className="lg:w-156 lg:h-72 w-72 h-136 lg:flex flex-wrap flex flex-col relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
           <div className="absolute mt-8 ml-6 bg-sky-200 rounded-lg overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
               <div className="w-6 h-5 left-2 top-2 absolute">
@@ -95,7 +94,7 @@ function Service() {
             <div className="w-60 text-left  text-neutral-600 text-base font-semibold font-['Inter'] leading-tight dark:text-white">
               Cloud & DevOps Excellence
             </div>
-            <div className="sm:w-75 sm:h-32 w-62 h-30 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
+            <div className="lg:w-75 lg:h-32 w-62 h-30 tracking-wide text-left items-center justify-start text-blue-950 text-sm font-normal font-['Inter'] leading-tight dark:text-[#E1E1E1]">
               I streamline deployment with Docker and Kubernetes, leveraging AWS
               for scalable, secure, and high-performance environments—ensuring
               smooth CI/CD workflows, reliable application delivery, and
@@ -110,7 +109,7 @@ function Service() {
           />
           </div>
         </div>
-        <div className="w-72 h-72 sm:ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
+        <div className="w-72 h-72 lg:ml-7 relative rounded-[10px] border border-white bg-gradient-to-br from-[#ECF4FF] via-[#EBF3FF] to-[#E4ECFA] dark:border-[#2B2B2B] dark:bg-gradient-to-br dark:from-[#272727] dark:via-[#1C1C1C_50] dark:to-[#050505]">
           <div className=" mt-8 ml-6 absolute bg-sky-200 rounded-lg overflow-hidden dark:bg-[#F5F8FF]">
             <div className="w-10 h-10 relative overflow-hidden">
               <div className="w-6 h-5 left-2 top-2 absolute">
@@ -132,7 +131,6 @@ function Service() {
         </div>
       </div>
       </div>
-    </div>
     </section>
   );
 }

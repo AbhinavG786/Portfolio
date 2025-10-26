@@ -152,7 +152,7 @@ function Hero({ dark }) {
       <button
         onClick={() => handleScroll("#Contact")}
         data-property-1="Default"
-        className="relative md:w-48 md:h-14 w-40 h-10 md:mt-140 md:ml-4 mt-170 ml-6 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 dark:outline-sky-400 dark:hover:bg-sky-500 "
+        className="relative md:w-48 md:h-14 w-40 h-10 md:mt-140 md:ml-4 mt-170 ml-0 rounded-[75px] outline-1 outline-offset-[-1px] outline-neutral-600 dark:outline-sky-400 dark:hover:bg-sky-500 hover:bg-neutral-200"
       >
         <label className="justify-start text-neutral-600 dark:text-white text-base font-medium font-['Montserrat']">
           Contact Me

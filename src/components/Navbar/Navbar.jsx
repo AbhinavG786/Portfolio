@@ -18,7 +18,7 @@ function Navbar({ toggleDark, dark }) {
   };
 
   return (
-    <nav className="pt-10 md:px-30 px-6 flex justify-between items-center sm:gap-10 md:gap-30 gap-12">
+    <nav className="pt-10 flex justify-evenly items-center  gap-12">
       <span className=" text-black md:text-3xl text-2xl font-normal font-['Oleo_Script'] dark:text-white">
         Abhinav
       </span>
@@ -54,7 +54,7 @@ function Navbar({ toggleDark, dark }) {
       <div className="hidden md:block">
         <button
           onClick={() => handleScroll("#Contact")}
-          className="w-32 h-11 p-2.5 rounded-lg outline-2 outline-offset-[-2px] outline-neutral-600 flex justify-center items-center hover:bg-gray-300 dark:text-gray-200 dark:outline-sky-400 dark:hover:bg-sky-400"
+          className="w-32 h-11 p-2.5 rounded-lg outline-2 outline-offset-[-2px] outline-neutral-600 flex justify-center items-center hover:bg-neutral-200 dark:text-gray-200 dark:outline-sky-400 dark:hover:bg-sky-400"
         >
           <label className="justify-start text-neutral-600 text-lg font-medium font-['Montserrat'] dark:text-gray-200">
             Contact
