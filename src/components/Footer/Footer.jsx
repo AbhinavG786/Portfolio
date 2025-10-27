@@ -54,7 +54,6 @@ function Footer() {
               width="32"
               height="32"
               fill="currentColor"
-              class="bi bi-linkedin"
               viewBox="0 0 16 16"
               className=" w-8 h-8 m-3 text-black dark:text-white"
             >
@@ -71,7 +70,6 @@ function Footer() {
               width="32"
               height="32"
               fill="currentColor"
-              class="bi bi-github"
               viewBox="0 0 16 16"
               className=" w-8 h-8 m-3 text-black dark:text-white"
             >
@@ -88,7 +86,6 @@ function Footer() {
               width="32"
               height="32"
               fill="currentColor"
-              class="bi bi-instagram"
               viewBox="0 0 16 16"
               className=" w-8 h-8 m-3 text-black dark:text-white"
             >
@@ -105,7 +102,6 @@ function Footer() {
               width="32"
               height="32"
               fill="currentColor"
-              class="bi bi-twitter-x"
               viewBox="0 0 16 16"
               className=" w-8 h-8 m-3 text-black dark:text-white"
             >
@@ -122,7 +118,6 @@ function Footer() {
               width="32"
               height="32"
               fill="currentColor"
-              class="bi bi-discord"
               viewBox="0 0 16 16"
               className=" w-8 h-8 m-3 text-black dark:text-white"
             >

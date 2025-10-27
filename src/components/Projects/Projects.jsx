@@ -2,6 +2,8 @@ import React from "react";
 import projectPic from "../../assets/projectPic.jpg";
 import recruitmentPlatform from "../../assets/recruitmentPlatform.png";
 import portfolio from "../../assets/portfolio.png";
+import eventure from "../../assets/eventure.jpg";
+import horizon from "../../assets/horizon.png";
 import projectSend from "../../assets/projectSend.svg";
 import "@fontsource/inter/400.css";
 
@@ -21,7 +23,7 @@ const projects = [
   {
     title: "Horizon",
     description: "Node.js,Mongoose,MongoDB,Socket-IO,Passport.js",
-    image: projectPic,
+    image: horizon,
   },
   {
     title: "Cartless",
@@ -32,7 +34,7 @@ const projects = [
     title: "Eventure",
     description:
       "Node.js,TypeScript,TypeORM,PostgreSQL,Firebase,Redis,ImageKit",
-    image: projectPic,
+    image: eventure,
   },
   {
     title: "Portfolio",
@@ -102,13 +104,13 @@ function Projects() {
     },
     responsive: [
       // {breakpoint: 1800, settings: { slidesToShow: 3 } },
-      { breakpoint: 1160, settings: { slidesToShow: 2 } },
-      { breakpoint: 800, settings: { slidesToShow: 1 } },
+      { breakpoint: 1220, settings: { slidesToShow: 2 } },
+      { breakpoint: 840, settings: { slidesToShow: 1 } },
     ],
   };
 
   const rewindToStart = () => {
-    let index = projects.length - 4; // last visible group
+    let index = projects.length - 3; // last visible group
     const rewindInterval = setInterval(() => {
       index--;
       if (index >= 0) {
