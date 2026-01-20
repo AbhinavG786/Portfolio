@@ -47,9 +47,10 @@ function Navbar({ toggleDark, dark }) {
         >
           Services
         </button>
-        <button className=" text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200 hover:text-blue-400">
+        <a className=" text-zinc-950 text-lg font-medium font-['Montserrat'] dark:text-gray-200 hover:text-blue-400"
+        target="_blank" href="/AbhinavResume.pdf" download="AbhinavResume.pdf" rel="noopener noreferrer">
           Resume
-        </button>
+        </a>
       </div>
       <div className="hidden md:block">
         <button
@@ -129,12 +130,13 @@ function Navbar({ toggleDark, dark }) {
           >
             Services
           </button>
-          <button
+          <a
             onClick={() => setIsOpen(false)}
             className="dark:hover:text-blue-400"
+            target="_blank" href="/AbhinavResume.pdf" download="AbhinavResume.pdf" rel="noopener noreferrer"
           >
             Resume
-          </button>
+          </a>
           <button
             onClick={() => {
               handleScroll("#Contact");
