@@ -7,6 +7,7 @@ import Service from "./components/Services/Services.jsx";
 import Projects from "./components/Projects/Projects.jsx";
 import Contact from "./components/Contact/Contact.jsx";
 import Footer from "./components/Footer/Footer.jsx";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
   const [dark, setDark] = useState(() => {
@@ -34,6 +35,7 @@ function App() {
         <Projects />
         <Contact />
         <Footer />
+        <SpeedInsights />
       </div>
     </>
   );
