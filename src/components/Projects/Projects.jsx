@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import projectPic from "../../assets/projectPic.jpg";
 import recruitmentPlatform from "../../assets/recruitmentPlatform.png";
-import portfolio from "../../assets/portfolio.png";
+import portfolio from "../../assets/Portfolio.png";
 import eventure from "../../assets/eventure.jpg";
 import horizon from "../../assets/horizon.png";
 import projectSend from "../../assets/projectSend.svg";
