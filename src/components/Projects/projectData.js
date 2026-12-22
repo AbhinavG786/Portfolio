@@ -1,0 +1,90 @@
+import recruitment from "../../assets/recruitmentPlatform.png";
+import solace from "../../assets/solaceDashboard.png";
+import eventure from "../../assets/eventure.jpg";
+
+// Each repo is relative to github.com/AbhinavG786. Keep the first three tags concise.
+export const projects = [
+  {
+    title: "Recruitment Platform",
+    repo: "RecruitmentPlatformV2",
+    description: "GDG’s recruitment backend handled applications, file uploads and notifications for over 100 students.",
+    stack: ["Node.js", "Prisma", "PostgreSQL", "Express", "AWS S3", "Google OAuth", "Swagger"],
+    label: "Application portal",
+    image: recruitment,
+  },
+  {
+    title: "Sentinel",
+    repo: "Sentinel",
+    description: "A Node.js SDK sends logs to a Kafka pipeline that redacts sensitive data before AI incident analysis.",
+    stack: ["TypeScript", "Kafka", "Redis", "Node.js", "PostgreSQL", "Docker", "Gemini", "LiteLLM"],
+    label: "Incident analysis",
+    diagram: [["client", "Node SDK"], ["shield", "Redaction"], ["scan", "Analysis"]],
+    resource: { label: "npm", url: "https://www.npmjs.com/package/@abhinavg786/sentinel-sdk" },
+  },
+  {
+    title: "Gopher-Guard",
+    repo: "Gopher-Guard",
+    description: "A distributed rate limiter that uses Raft to keep API limits consistent across nodes without Redis.",
+    stack: ["Go", "Raft", "gRPC", "Protobuf", "BoltDB", "Docker", "Nginx", "Prometheus", "Grafana"],
+    label: "Raft replication",
+    resource: { label: "Release", url: "https://github.com/AbhinavG786/Gopher-Guard/releases/tag/v1.2.1" },
+    diagram: [["client", "Go client"], ["server", "Leader"], ["server", "Follower"], ["server", "Follower"]],
+  },
+  {
+    title: "AirPool",
+    repo: "AirPool",
+    description: "Matches airport passengers to shared cabs based on available seats, luggage space and detour limits.",
+    stack: ["TypeScript", "MongoDB", "Node.js", "Express", "Mongoose", "Swagger"],
+    label: "Ride pooling API",
+    diagram: [["people", "Riders"], ["route", "Matching"], ["car", "Cab pool"]],
+  },
+  {
+    title: "Gopher-Cache",
+    repo: "Gopher-Cache",
+    description: "An in-memory key-value server with pub/sub messaging and an append-only log for persistence.",
+    stack: ["Go", "TCP", "Pub/Sub", "AOF", "RESP-style protocol"],
+    label: "Cache server",
+    diagram: [["client", "TCP client"], ["server", "Server"], ["db", "Memory"], ["file", "AOF log"]],
+  },
+  {
+    title: "Solace",
+    repo: "Solace-Multimodal",
+    description: "An astronaut wellbeing dashboard that combines audio and video signals with Maitri, a conversational assistant.",
+    stack: ["Python", "FastAPI", "OpenCV", "PyTorch"],
+    label: "Solace dashboard",
+    image: solace,
+  },
+  {
+    title: "Cortex",
+    repo: "Cortex",
+    description: "A video pipeline that detects faces frame by frame and returns annotated video and JSON coordinates.",
+    stack: ["Python", "Flask", "MediaPipe", "ImageIO", "Pillow", "PostgreSQL", "Docker", "Nginx"],
+    label: "Video processing",
+    diagram: [["video", "Upload"], ["scan", "MediaPipe"], ["video", "Video"], ["json", "JSON"]],
+  },
+  {
+    title: "Horizon",
+    repo: "Horizon",
+    description: "A real-time chat backend for GDG members to share messages in team channels and private conversations.",
+    stack: ["Node.js", "Socket.IO", "MongoDB", "Express", "Mongoose", "Passport.js", "Google OAuth"],
+    label: "Message delivery",
+    diagram: [["chat", "Sender"], ["server", "Socket.IO"], ["chat", "Channel"], ["chat", "Direct"]],
+  },
+  {
+    title: "Eventure",
+    repo: "Eventure",
+    description: "A campus events backend that builds personalized feeds from the student societies each user follows.",
+    stack: ["TypeScript", "Redis", "PostgreSQL", "Node.js", "TypeORM", "Firebase", "ImageKit"],
+    label: "Mobile event feed",
+    image: eventure,
+    mobile: true,
+  },
+  {
+    title: "Cartless",
+    repo: "Cartless",
+    description: "A self-checkout backend that turns scanned items into a cart and issues a QR receipt after payment.",
+    stack: ["Node.js", "Prisma", "Razorpay", "Express", "Mongoose", "JWT"],
+    label: "Checkout flow",
+    diagram: [["cart", "Cart"], ["pay", "Payment"], ["qr", "QR receipt"]],
+  },
+];

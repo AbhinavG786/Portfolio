@@ -1,12 +1,21 @@
-@import "tailwindcss";
-@custom-variant dark (&:where(.dark, .dark *));
+@import "@fontsource/montserrat/latin-700.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/inter/latin-700.css";
 
-/* index.css or globals */
-html, body {
-  @apply bg-white dark:bg-black min-h-screen;
-}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 74px; }
+body, h1, h2, h3, p { margin: 0; }
+body { font-family: Inter, sans-serif; background: #0c0f11; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button, a { cursor: pointer; }
+button { background: none; border: none; padding: 0; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+img { display: block; max-width: 100%; }
 
-@theme {
-  --breakpoint-md:50rem;
-  --breakpoint-2xl: 100rem;
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  a, button { transition: color .16s, background-color .16s, border-color .16s, transform .16s; }
 }
